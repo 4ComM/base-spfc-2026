@@ -32,7 +32,7 @@ background:radial-gradient(120% 60% at 50% -10%,rgba(200,16,46,.28),transparent 
 .pf{position:fixed;inset:0;z-index:5;background:var(--bg);display:flex;flex-direction:column;max-width:520px;margin:0 auto;padding:max(12px,env(safe-area-inset-top)) 16px max(12px,env(safe-area-inset-bottom));
 background:radial-gradient(110% 45% at 80% 0,rgba(200,16,46,.30),transparent 60%),var(--bg);animation:in .28s ease}
 @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.pf[hidden]{display:none}
+.pf[hidden]{display:none}.pf{overflow-y:auto}
 .ph{display:flex;gap:14px;align-items:flex-end;position:relative}
 .ph img{width:27vw;max-width:130px;aspect-ratio:1;object-fit:cover;border-radius:16px;border:1px solid var(--ln);background:var(--c2)}
 .pid{flex:1;min-width:0;padding-bottom:2px}.pc{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mu);border-left:3px solid var(--rd);padding-left:6px}
